@@ -1,0 +1,7 @@
+Frontend Developer role requiring React , javascript, HTML, CSS, Git, and problem solving skills, Candidate should have knowledge of modern frontend frameworks and ability to build responsive web applications.
+
+cd ".\interview-ai-yt\Frontend"
+npm run dev
+
+cd "Desktop\Aryan documents\code\6th sem proj\interview-ai-yt\Backend"
+node server.js
